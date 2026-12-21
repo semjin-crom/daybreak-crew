@@ -1,0 +1,32 @@
+- 2026-12-21T15:06:59.876Z crew.shift.started — dry-run
+- 2026-12-21T15:07:01.615Z workflow.started
+- 2026-12-21T15:07:01.617Z workflow.superstep.started
+- 2026-12-21T15:07:01.619Z workflow.step.started — input
+- 2026-12-21T15:07:01.625Z workflow.step.finished — input
+- 2026-12-21T15:07:01.659Z workflow.checkpointed
+- 2026-12-21T15:07:01.660Z workflow.superstep.started
+- 2026-12-21T15:07:01.661Z workflow.step.started — scout
+- 2026-12-21T15:07:15.358Z workflow.step.finished — scout
+- 2026-12-21T15:07:15.407Z workflow.checkpointed
+- 2026-12-21T15:07:15.408Z workflow.superstep.started
+- 2026-12-21T15:07:15.408Z workflow.step.started — select
+- 2026-12-21T15:07:15.416Z workflow.step.finished — select
+- 2026-12-21T15:07:15.459Z workflow.checkpointed
+- 2026-12-21T15:07:15.460Z workflow.superstep.started
+- 2026-12-21T15:07:15.461Z workflow.step.started — fix
+- 2026-12-21T15:07:15.566Z crew.effect.started — dry-run — AaKZF5H6PLzjtY19LkM8
+- 2026-12-21T15:07:15.567Z crew.dry-run — Would branch, fix AaKZF5H6PLzjtY19LkM8, test, check diff, open PR, wait for SonarCloud, and request review before merge
+- 2026-12-21T15:07:15.683Z crew.effect.done — dry-run — AaKZF5H6PLzjtY19LkM8
+- 2026-12-21T15:07:15.685Z workflow.step.finished — fix
+- 2026-12-21T15:07:15.726Z workflow.checkpointed
+- 2026-12-21T15:07:15.726Z workflow.superstep.started
+- 2026-12-21T15:07:15.727Z workflow.step.started — steward
+- 2026-12-21T15:07:24.359Z workflow.step.finished — steward
+- 2026-12-21T15:07:24.421Z workflow.checkpointed
+- 2026-12-21T15:07:24.422Z workflow.superstep.started
+- 2026-12-21T15:07:24.423Z workflow.step.started — output
+- 2026-12-21T15:07:24.424Z workflow.step.finished — output
+- 2026-12-21T15:07:24.466Z workflow.checkpointed
+- 2026-12-21T15:07:24.496Z workflow.checkpointed
+- 2026-12-21T15:07:24.497Z workflow.finished
+- 2026-12-21T15:07:24.499Z crew.shift.finished — dry-run
