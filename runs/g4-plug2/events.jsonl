@@ -1,0 +1,25 @@
+{"timestamp":"2026-12-21T15:16:23.072Z","kind":"crew.shift.started","message":"live"}
+{"timestamp":"2026-12-21T15:16:24.356Z","kind":"workflow.started"}
+{"timestamp":"2026-12-21T15:16:24.359Z","kind":"workflow.superstep.started"}
+{"timestamp":"2026-12-21T15:16:24.361Z","kind":"workflow.step.started","nodeId":"input"}
+{"timestamp":"2026-12-21T15:16:24.367Z","kind":"workflow.step.finished","nodeId":"input"}
+{"timestamp":"2026-12-21T15:16:24.417Z","kind":"workflow.checkpointed"}
+{"timestamp":"2026-12-21T15:16:24.419Z","kind":"workflow.superstep.started"}
+{"timestamp":"2026-12-21T15:16:24.420Z","kind":"workflow.step.started","nodeId":"scout"}
+{"timestamp":"2026-12-21T15:16:40.853Z","kind":"workflow.step.finished","nodeId":"scout"}
+{"timestamp":"2026-12-21T15:16:40.887Z","kind":"workflow.checkpointed"}
+{"timestamp":"2026-12-21T15:16:40.890Z","kind":"workflow.superstep.started"}
+{"timestamp":"2026-12-21T15:16:40.891Z","kind":"workflow.step.started","nodeId":"select"}
+{"timestamp":"2026-12-21T15:16:40.900Z","kind":"workflow.step.finished","nodeId":"select"}
+{"timestamp":"2026-12-21T15:16:40.925Z","kind":"workflow.checkpointed"}
+{"timestamp":"2026-12-21T15:16:40.926Z","kind":"workflow.superstep.started"}
+{"timestamp":"2026-12-21T15:16:40.927Z","kind":"workflow.step.started","nodeId":"fix"}
+{"timestamp":"2026-12-21T15:16:42.385Z","kind":"crew.effect.started","effect":"branch","key":"daybreak/g4-plug2"}
+{"timestamp":"2026-12-21T15:17:26.549Z","kind":"crew.shift.started","message":"live"}
+{"timestamp":"2026-12-21T15:17:26.637Z","kind":"workflow.started"}
+{"timestamp":"2026-12-21T15:17:26.638Z","kind":"workflow.superstep.started"}
+{"timestamp":"2026-12-21T15:17:26.641Z","kind":"workflow.step.started","nodeId":"fix"}
+{"timestamp":"2026-12-21T15:17:28.143Z","kind":"workflow.step.failed","nodeId":"fix","error":"Will not replay branch daybreak/g4-plug2; reconcile ledger row 1"}
+{"timestamp":"2026-12-21T15:17:28.170Z","kind":"workflow.checkpointed","nodeId":"fix"}
+{"timestamp":"2026-12-21T15:17:28.174Z","kind":"workflow.failed","error":"Will not replay branch daybreak/g4-plug2; reconcile ledger row 1"}
+{"timestamp":"2026-12-21T15:17:28.175Z","kind":"crew.shift.failed","error":"Error: Workflow failed: Will not replay branch daybreak/g4-plug2; reconcile ledger row 1"}
