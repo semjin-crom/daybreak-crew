@@ -1,0 +1,14 @@
+# dependencies
+node_modules/
+
+# runtime state (Omega checkpoints + SQLite side-effect ledger)
+.state/
+
+# local env files (never commit real secrets; .env.example is allowed)
+.env
+.env.*
+!.env.example
+
+# editor / OS noise
+.DS_Store
+*.log

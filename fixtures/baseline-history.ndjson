@@ -1,0 +1,15 @@
+{"testId":"auth.login","suite":"auth","status":"fail","durationMs":42,"timestamp":"2026-01-29T02:00:00Z","runId":"night-29"}
+{"testId":"auth.login","suite":"auth","status":"fail","durationMs":45,"timestamp":"2026-01-30T02:00:00Z","runId":"night-30"}
+{"testId":"auth.login","suite":"auth","status":"fail","durationMs":40,"timestamp":"2026-01-31T02:00:00Z","runId":"night-31"}
+{"testId":"billing.refund","suite":"billing","status":"pass","durationMs":122,"timestamp":"2026-01-29T02:00:00Z","runId":"night-29"}
+{"testId":"billing.refund","suite":"billing","status":"pass","durationMs":125,"timestamp":"2026-01-30T02:00:00Z","runId":"night-30"}
+{"testId":"billing.refund","suite":"billing","status":"pass","durationMs":120,"timestamp":"2026-01-31T02:00:00Z","runId":"night-31"}
+{"testId":"search.index","suite":"search","status":"pass","durationMs":82,"timestamp":"2026-01-29T02:00:00Z","runId":"night-29"}
+{"testId":"search.index","suite":"search","status":"pass","durationMs":85,"timestamp":"2026-01-30T02:00:00Z","runId":"night-30"}
+{"testId":"search.index","suite":"search","status":"pass","durationMs":80,"timestamp":"2026-01-31T02:00:00Z","runId":"night-31"}
+{"testId":"email.digest","suite":"email","status":"pass","durationMs":22,"timestamp":"2026-01-29T02:00:00Z","runId":"night-29"}
+{"testId":"email.digest","suite":"email","status":"pass","durationMs":25,"timestamp":"2026-01-30T02:00:00Z","runId":"night-30"}
+{"testId":"email.digest","suite":"email","status":"pass","durationMs":20,"timestamp":"2026-01-31T02:00:00Z","runId":"night-31"}
+{"testId":"storage.restore","suite":"storage","status":"fail","durationMs":212,"timestamp":"2026-01-29T02:00:00Z","runId":"night-29"}
+{"testId":"storage.restore","suite":"storage","status":"fail","durationMs":215,"timestamp":"2026-01-30T02:00:00Z","runId":"night-30"}
+{"testId":"storage.restore","suite":"storage","status":"fail","durationMs":210,"timestamp":"2026-01-31T02:00:00Z","runId":"night-31"}

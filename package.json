@@ -1,0 +1,12 @@
+{
+  "name": "daybreak-crew",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "report": "node bin/flakebook.js report fixtures/sample-history.ndjson"
+  },
+  "bin": { "flakebook": "bin/flakebook.js" },
+  "engines": { "node": ">=22.18.0" },
+  "license": "MIT"
+}
