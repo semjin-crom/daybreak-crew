@@ -36,24 +36,40 @@ test('sample fixture covers every class and output is byte-identical across runs
   assert.deepEqual(markdown, success(...args));
 });
 
+test('report separates shared test IDs by suite and keeps unsuited IDs plain', t => {
+  const dir = mkdtempSync(join(tmpdir(), 'flakebook-'));
+  t.after(() => rmSync(dir, { recursive: true, force: true }));
+  const path = join(dir, 'history.ndjson');
+  const rows = [
+    { testId: 'shared', suite: 'alpha', status: 'pass' },
+    { testId: 'shared', suite: 'beta', status: 'pass' },
+    { testId: 'shared', status: 'pass' },
+    { testId: 'shared', suite: null, status: 'fail' },
+  ];
+  writeFileSync(path, rows.map(row => JSON.stringify(row)).join('\n'));
+  const report = JSON.parse(success('report', path));
+  assert.equal(report.counts.tests, 3);
+  assert.deepEqual(report.tests.map(item => item.testId), ['alpha::shared', 'beta::shared', 'shared']);
+});
+
 test('messy input reports malformed lines, invalid records, and duplicates separately', () => {
   const report = JSON.parse(success('report', 'fixtures/messy-history.ndjson'));
-  assert.deepEqual(report.counts, { duplicates: 1, errors: 2, invalid: 3, records: 2, tests: 1 });
-  assert.equal(report.tests[0].classification, 'insufficient-data');
+  assert.deepEqual(report.counts, { duplicates: 1, errors: 2, invalid: 3, records: 2, tests: 2 });
+  assert.ok(report.tests.every(item => item.classification === 'insufficient-data'));
 });
 
 test('comparison fixtures show one recovery and one regression in both formats', () => {
   const args = ['compare', baseline, sample];
   const json = success(...args);
   assert.deepEqual(JSON.parse(json).changes, {
-    added: ['export.csv'], newFlaky: ['search.index'], recovered: ['auth.login'],
-    regressed: ['billing.refund'], removed: [], stillFailing: ['storage.restore'],
+    added: ['export::export.csv'], newFlaky: ['search::search.index'], recovered: ['auth::auth.login'],
+    regressed: ['billing::billing.refund'], removed: [], stillFailing: ['storage::storage.restore'],
   });
   assert.deepEqual(json, success(...args));
   const markdownArgs = [...args, '--format', 'markdown'];
   const markdown = success(...markdownArgs);
-  assert.match(markdown.toString(), /## recovered\n\n- auth\\\.login/);
-  assert.match(markdown.toString(), /## regressed\n\n- billing\\\.refund/);
+  assert.match(markdown.toString(), /## recovered\n\n- auth::auth\\\.login/);
+  assert.match(markdown.toString(), /## regressed\n\n- billing::billing\\\.refund/);
   assert.deepEqual(markdown, success(...markdownArgs));
 });
 
