@@ -1,0 +1,25 @@
+- 2026-12-21T15:16:23.072Z crew.shift.started — live
+- 2026-12-21T15:16:24.356Z workflow.started
+- 2026-12-21T15:16:24.359Z workflow.superstep.started
+- 2026-12-21T15:16:24.361Z workflow.step.started — input
+- 2026-12-21T15:16:24.367Z workflow.step.finished — input
+- 2026-12-21T15:16:24.417Z workflow.checkpointed
+- 2026-12-21T15:16:24.419Z workflow.superstep.started
+- 2026-12-21T15:16:24.420Z workflow.step.started — scout
+- 2026-12-21T15:16:40.853Z workflow.step.finished — scout
+- 2026-12-21T15:16:40.887Z workflow.checkpointed
+- 2026-12-21T15:16:40.890Z workflow.superstep.started
+- 2026-12-21T15:16:40.891Z workflow.step.started — select
+- 2026-12-21T15:16:40.900Z workflow.step.finished — select
+- 2026-12-21T15:16:40.925Z workflow.checkpointed
+- 2026-12-21T15:16:40.926Z workflow.superstep.started
+- 2026-12-21T15:16:40.927Z workflow.step.started — fix
+- 2026-12-21T15:16:42.385Z crew.effect.started — branch — daybreak/g4-plug2
+- 2026-12-21T15:17:26.549Z crew.shift.started — live
+- 2026-12-21T15:17:26.637Z workflow.started
+- 2026-12-21T15:17:26.638Z workflow.superstep.started
+- 2026-12-21T15:17:26.641Z workflow.step.started — fix
+- 2026-12-21T15:17:28.143Z workflow.step.failed — fix — Will not replay branch daybreak/g4-plug2; reconcile ledger row 1
+- 2026-12-21T15:17:28.170Z workflow.checkpointed — fix
+- 2026-12-21T15:17:28.174Z workflow.failed — Will not replay branch daybreak/g4-plug2; reconcile ledger row 1
+- 2026-12-21T15:17:28.175Z crew.shift.failed — Error: Workflow failed: Will not replay branch daybreak/g4-plug2; reconcile ledger row 1
