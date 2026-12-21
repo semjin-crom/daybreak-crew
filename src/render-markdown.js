@@ -3,7 +3,9 @@ function escape(text) {
 }
 
 function counts(summary) {
-  return Object.keys(summary).sort().map(key => `- ${key}: ${summary[key]}`);
+  return Object.keys(summary)
+    .sort((a, b) => (a < b ? -1 : a > b ? 1 : 0))
+    .map(key => `- ${key}: ${summary[key]}`);
 }
 
 export function renderMarkdown(report) {
