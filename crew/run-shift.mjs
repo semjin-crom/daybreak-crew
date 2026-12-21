@@ -46,7 +46,7 @@ function liveHandlers({ repoDir, shiftId }) {
       }
       await git('fetch', 'origin', 'refs/heads/main:refs/remotes/origin/main');
       const baseSha = (await git('rev-parse', 'refs/remotes/origin/main')).trim();
-      const { exitCode, resultFile } = await effect('branch', branch, () => invokeTirionFix({
+      const { exitCode, resultFile, attempts } = await effect('branch', branch, () => invokeTirionFix({
         repoDir, branch, issue, from: baseSha,
       }));
       await rm(dirname(resultFile), { recursive: true, force: true });
@@ -57,14 +57,14 @@ function liveHandlers({ repoDir, shiftId }) {
       }
       await git('add', '-A', ...paths);
       const diff = await patch();
-      if (!diff) return { status: 'deferred', reason: 'Mechanic produced no diff', branch };
+      if (!diff) return { status: 'deferred', reason: 'Mechanic produced no diff', branch, mechanicAttempts: attempts };
       const inspection = checkDiff(diff, { jobType: 'fix' });
       if (!inspection.ok || /^(?:GIT binary patch|(?:old|new|new file) mode (?:120000|160000))$/m.test(diff)) {
-        return { status: 'deferred', reason: 'Diff failed policy', violations: inspection.violations, branch };
+        return { status: 'deferred', reason: 'Diff failed policy', violations: inspection.violations, branch, mechanicAttempts: attempts };
       }
       const tree = (await git('write-tree')).trim();
       const tests = await runCommand('npm', ['test'], repoDir, { allowFailure: true });
-      if (tests.exitCode !== 0) return { status: 'deferred', reason: 'Tests failed', branch };
+      if (tests.exitCode !== 0) return { status: 'deferred', reason: 'Tests failed', branch, mechanicAttempts: attempts };
       if ((await git('write-tree')).trim() !== tree || await git('diff', '--name-only') ||
           await git('ls-files', '--others', '--exclude-standard', ...paths)) {
         throw new Error('Working tree changed during tests');
@@ -86,7 +86,7 @@ function liveHandlers({ repoDir, shiftId }) {
         gate = await github.sonarGateForSha(sha);
         if (gate === 'passed' || gate === 'failed') break;
       }
-      return { status: 'review', branch, sha, prUrl, gate,
+      return { status: 'review', branch, sha, prUrl, gate, mechanicAttempts: attempts,
         diffSummary: (await git('show', '--stat', '--format=', sha)).trim(),
         diff: diff.slice(0, 12_000), truncated: diff.length > 12_000 };
     },
