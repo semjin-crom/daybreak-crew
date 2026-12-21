@@ -12,7 +12,7 @@ export function normalize(records) {
     const timestamp = record.timestamp;
     const time = typeof timestamp === 'string' &&
       /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|[+-]\d{2}:\d{2})$/.test(timestamp)
-      ? Date.parse(timestamp) : NaN;
+      ? Date.parse(timestamp) : Number.NaN;
     const entry = {
       testId: record.testId.trim(),
       suite: typeof record.suite === 'string' ? record.suite : null,
