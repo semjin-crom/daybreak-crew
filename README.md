@@ -17,6 +17,8 @@ Write one JSON object per line:
 
 `testId` must be a nonblank string and `status` must be `pass` or `fail`. Supply `suite` and `runId` as strings, `durationMs` as a nonnegative number, and `timestamp` as an ISO timestamp with seconds and an explicit time zone. Missing or unusable metadata becomes `null`. Blank lines are ignored; malformed JSON, invalid records, and identical normalized records are skipped and counted separately. An empty file is valid.
 
+Flakebook groups and displays tests as `suite::testId` when `suite` is non-null, and as plain `testId` otherwise.
+
 ## CLI
 
 ```sh
