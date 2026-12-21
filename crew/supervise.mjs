@@ -227,7 +227,7 @@ async function supervise(options) {
       const git = async (...args) => {
         const result = await child('git', args, Math.min(60_000, remaining()));
         if (result.code !== 0) throw new Error(result.error ?? (result.stderr?.trim() || `Git exit ${result.code}`));
-        return result.stdout.trim();
+        return args[0] === 'status' ? result.stdout.trimEnd() : result.stdout.trim();
       };
       try {
         const branch = await git('branch', '--show-current');
@@ -236,14 +236,19 @@ async function supervise(options) {
           await event('janitor-skipped', 'Main checkout has no tracked changes');
           return;
         }
-        if (await git('ls-files', '--', 'runs/') || await git('ls-tree', '--name-only', 'HEAD', 'runs') ||
-            await git('ls-tree', '--name-only', 'main', 'runs')) throw new Error('Refusing cleanup with tracked runs/');
+        const touchesRuns = changes.split('\n').some(line => {
+          const path = line.slice(3);
+          const rename = /^[RC]|^.[RC]/.test(line) && path.match(/^("(?:[^"\\]|\\.)*"|[^"].*?) -> (.*)$/);
+          const paths = rename ? rename.slice(1) : [path];
+          return paths.some(entry => /^"?runs\//.test(entry));
+        });
+        if (touchesRuns) throw new Error('Refusing cleanup with tracked runs/');
         await git('reset', '--hard', 'HEAD');
         await git('switch', '--no-overwrite-ignore', 'main');
-        // Split the fast-forward pull so the exact tree can be checked before updating main.
+        // Split the fast-forward pull so changes can be checked before updating main.
         await git('fetch', 'origin', 'main');
         const upstream = await git('rev-parse', 'FETCH_HEAD');
-        if (await git('ls-tree', '--name-only', upstream, 'runs')) throw new Error('Refusing to pull tracked runs/');
+        if (await git('diff', '--name-only', 'HEAD..FETCH_HEAD', '--', 'runs/')) throw new Error('Refusing to pull tracked runs/');
         await git('merge', '--ff-only', '--no-overwrite-ignore', upstream);
         await event('janitor-done', 'Reset tracked changes, switched to main, and fast-forward pulled origin/main');
       } catch (error) { await event('janitor-failed', error.message); }
