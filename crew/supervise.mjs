@@ -117,14 +117,14 @@ async function supervise(options) {
   const stop = new AbortController();
   let active;
   let state;
-  let signal;
+  const stopState = { signal: undefined };
   let heartbeat;
   let beats = Promise.resolve();
   const kill = pid => { if (pid) try { process.kill(-pid, 'SIGKILL'); } catch (error) {
     if (error.code !== 'ESRCH') console.error(error.message);
   } };
   const terminate = name => {
-    signal ??= name;
+    stopState.signal ??= name;
     stop.abort();
     kill(active?.pid);
   };
@@ -217,7 +217,7 @@ async function supervise(options) {
     const pause = async phase => {
       const boundary = phase === 1 ? options.phase1Min : options.phase1Min + options.phase2Min;
       const until = Math.min(Date.now() + options.patrolMin * minute, phase === 3 ? Infinity : started + boundary * minute);
-      while (!signal && remaining() > 0 && Date.now() < until) {
+      while (!stopState.signal && remaining() > 0 && Date.now() < until) {
         await sleep(Math.min(10_000, remaining(), until - Date.now()), undefined, { signal: stop.signal })
           .catch(error => { if (error.name !== 'AbortError') throw error; });
       }
@@ -299,7 +299,7 @@ async function supervise(options) {
       await persist();
       await event('verify-finished', `Batch ${batch}: ${ok ? 'ok' : 'failed'}${error ? ` — ${error}` : ''}`, { batch, seed, ok });
     };
-    while (!signal && remaining() > 0) {
+    while (!stopState.signal && remaining() > 0) {
       const phase = computePhase((Date.now() - started) / minute, options.phase1Min, options.phase2Min);
       if (phase !== state.phase) {
         closeIdle();
@@ -316,11 +316,11 @@ async function supervise(options) {
             await event('gate', `Main quality gate: ${state.finalGate.status ?? 'unknown'}`);
           } catch (error) { await event('gate-failed', error.message); }
           await persist();
-          if (!signal && remaining() > 0) await report(false);
+          if (!stopState.signal && remaining() > 0) await report(false);
           state.phase3Done = true;
           await persist();
         }
-        if (!signal && state.idlePeriods.at(-1)?.endedAt !== null) await idle('Phase 3: no further maintenance or verification scheduled');
+        if (!stopState.signal && state.idlePeriods.at(-1)?.endedAt !== null) await idle('Phase 3: no further maintenance or verification scheduled');
       } else if (phase === 2 || state.cycles.some(record => record.status === 'nothing-to-do')) {
         await verify();
       } else if (state.fixJobs < options.maxFixJobs && state.tirionLaunches + 3 <= options.maxTirionLaunches) {
@@ -330,21 +330,21 @@ async function supervise(options) {
       }
       await pause(phase);
     }
-    if (!signal) {
+    if (!stopState.signal) {
       closeIdle();
       state.endedAt = now();
       state.status = 'completed';
       await persist();
       await report(true);
-      if (!signal) await event('completed', 'Shift deadline reached');
+      if (!stopState.signal) await event('completed', 'Shift deadline reached');
     }
-    if (signal) {
+    if (stopState.signal) {
       settlePending();
       closeIdle();
       state.endedAt = now();
       state.status = 'terminated';
       await persist();
-      await event('terminated', signal);
+      await event('terminated', stopState.signal);
       return 3;
     }
     return 0;

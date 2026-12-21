@@ -82,7 +82,7 @@ async function main(args) {
     if (!['--seed', '--batch', '--out'].includes(flag) || values.has(flag) || !value || value.startsWith('--')) return 1;
     values.set(flag, value);
   }
-  const integer = flag => /^-?\d+$/.test(values.get(flag)) ? Number(values.get(flag)) : NaN;
+  const integer = flag => /^-?\d+$/.test(values.get(flag)) ? Number(values.get(flag)) : Number.NaN;
   const seed = integer('--seed');
   const batch = integer('--batch');
   const out = values.get('--out');
