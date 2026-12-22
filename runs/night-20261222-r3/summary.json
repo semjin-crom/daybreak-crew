@@ -1,0 +1,781 @@
+{
+  "shiftId": "night-20261222-r3",
+  "startedAt": "2026-12-21T21:11:32.542Z",
+  "endedAt": "2026-12-22T03:26:32.687Z",
+  "deadlineAt": "2026-12-22T03:26:32.542Z",
+  "status": "completed",
+  "cyclesCompleted": 1,
+  "cycles": [
+    {
+      "n": 1,
+      "cycleId": "night-20261222-r3-c1",
+      "status": "nothing-to-do",
+      "issueKey": null,
+      "prUrl": null,
+      "reason": "No Sonar issue JSON was supplied."
+    }
+  ],
+  "tirionLaunches": 2,
+  "fixJobs": 0,
+  "verify": {
+    "total": 24,
+    "ok": 24,
+    "failed": 0,
+    "unknown": 0,
+    "batches": [
+      {
+        "batch": 1,
+        "seed": 1001,
+        "ok": true,
+        "checks": [
+          {
+            "name": "deterministic baseline report",
+            "ok": true,
+            "detail": "Two baseline reports were byte-identical"
+          },
+          {
+            "name": "baseline classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "current classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "comparison transitions",
+            "ok": true,
+            "detail": "All comparison sets matched the expected transitions"
+          }
+        ]
+      },
+      {
+        "batch": 2,
+        "seed": 1002,
+        "ok": true,
+        "checks": [
+          {
+            "name": "deterministic baseline report",
+            "ok": true,
+            "detail": "Two baseline reports were byte-identical"
+          },
+          {
+            "name": "baseline classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "current classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "comparison transitions",
+            "ok": true,
+            "detail": "All comparison sets matched the expected transitions"
+          }
+        ]
+      },
+      {
+        "batch": 3,
+        "seed": 1003,
+        "ok": true,
+        "checks": [
+          {
+            "name": "deterministic baseline report",
+            "ok": true,
+            "detail": "Two baseline reports were byte-identical"
+          },
+          {
+            "name": "baseline classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "current classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "comparison transitions",
+            "ok": true,
+            "detail": "All comparison sets matched the expected transitions"
+          }
+        ]
+      },
+      {
+        "batch": 4,
+        "seed": 1004,
+        "ok": true,
+        "checks": [
+          {
+            "name": "deterministic baseline report",
+            "ok": true,
+            "detail": "Two baseline reports were byte-identical"
+          },
+          {
+            "name": "baseline classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "current classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "comparison transitions",
+            "ok": true,
+            "detail": "All comparison sets matched the expected transitions"
+          }
+        ]
+      },
+      {
+        "batch": 5,
+        "seed": 1005,
+        "ok": true,
+        "checks": [
+          {
+            "name": "deterministic baseline report",
+            "ok": true,
+            "detail": "Two baseline reports were byte-identical"
+          },
+          {
+            "name": "baseline classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "current classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "comparison transitions",
+            "ok": true,
+            "detail": "All comparison sets matched the expected transitions"
+          }
+        ]
+      },
+      {
+        "batch": 6,
+        "seed": 1006,
+        "ok": true,
+        "checks": [
+          {
+            "name": "deterministic baseline report",
+            "ok": true,
+            "detail": "Two baseline reports were byte-identical"
+          },
+          {
+            "name": "baseline classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "current classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "comparison transitions",
+            "ok": true,
+            "detail": "All comparison sets matched the expected transitions"
+          }
+        ]
+      },
+      {
+        "batch": 7,
+        "seed": 1007,
+        "ok": true,
+        "checks": [
+          {
+            "name": "deterministic baseline report",
+            "ok": true,
+            "detail": "Two baseline reports were byte-identical"
+          },
+          {
+            "name": "baseline classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "current classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "comparison transitions",
+            "ok": true,
+            "detail": "All comparison sets matched the expected transitions"
+          }
+        ]
+      },
+      {
+        "batch": 8,
+        "seed": 1008,
+        "ok": true,
+        "checks": [
+          {
+            "name": "deterministic baseline report",
+            "ok": true,
+            "detail": "Two baseline reports were byte-identical"
+          },
+          {
+            "name": "baseline classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "current classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "comparison transitions",
+            "ok": true,
+            "detail": "All comparison sets matched the expected transitions"
+          }
+        ]
+      },
+      {
+        "batch": 9,
+        "seed": 1009,
+        "ok": true,
+        "checks": [
+          {
+            "name": "deterministic baseline report",
+            "ok": true,
+            "detail": "Two baseline reports were byte-identical"
+          },
+          {
+            "name": "baseline classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "current classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "comparison transitions",
+            "ok": true,
+            "detail": "All comparison sets matched the expected transitions"
+          }
+        ]
+      },
+      {
+        "batch": 10,
+        "seed": 1010,
+        "ok": true,
+        "checks": [
+          {
+            "name": "deterministic baseline report",
+            "ok": true,
+            "detail": "Two baseline reports were byte-identical"
+          },
+          {
+            "name": "baseline classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "current classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "comparison transitions",
+            "ok": true,
+            "detail": "All comparison sets matched the expected transitions"
+          }
+        ]
+      },
+      {
+        "batch": 11,
+        "seed": 1011,
+        "ok": true,
+        "checks": [
+          {
+            "name": "deterministic baseline report",
+            "ok": true,
+            "detail": "Two baseline reports were byte-identical"
+          },
+          {
+            "name": "baseline classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "current classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "comparison transitions",
+            "ok": true,
+            "detail": "All comparison sets matched the expected transitions"
+          }
+        ]
+      },
+      {
+        "batch": 12,
+        "seed": 1012,
+        "ok": true,
+        "checks": [
+          {
+            "name": "deterministic baseline report",
+            "ok": true,
+            "detail": "Two baseline reports were byte-identical"
+          },
+          {
+            "name": "baseline classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "current classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "comparison transitions",
+            "ok": true,
+            "detail": "All comparison sets matched the expected transitions"
+          }
+        ]
+      },
+      {
+        "batch": 13,
+        "seed": 1013,
+        "ok": true,
+        "checks": [
+          {
+            "name": "deterministic baseline report",
+            "ok": true,
+            "detail": "Two baseline reports were byte-identical"
+          },
+          {
+            "name": "baseline classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "current classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "comparison transitions",
+            "ok": true,
+            "detail": "All comparison sets matched the expected transitions"
+          }
+        ]
+      },
+      {
+        "batch": 14,
+        "seed": 1014,
+        "ok": true,
+        "checks": [
+          {
+            "name": "deterministic baseline report",
+            "ok": true,
+            "detail": "Two baseline reports were byte-identical"
+          },
+          {
+            "name": "baseline classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "current classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "comparison transitions",
+            "ok": true,
+            "detail": "All comparison sets matched the expected transitions"
+          }
+        ]
+      },
+      {
+        "batch": 15,
+        "seed": 1015,
+        "ok": true,
+        "checks": [
+          {
+            "name": "deterministic baseline report",
+            "ok": true,
+            "detail": "Two baseline reports were byte-identical"
+          },
+          {
+            "name": "baseline classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "current classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "comparison transitions",
+            "ok": true,
+            "detail": "All comparison sets matched the expected transitions"
+          }
+        ]
+      },
+      {
+        "batch": 16,
+        "seed": 1016,
+        "ok": true,
+        "checks": [
+          {
+            "name": "deterministic baseline report",
+            "ok": true,
+            "detail": "Two baseline reports were byte-identical"
+          },
+          {
+            "name": "baseline classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "current classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "comparison transitions",
+            "ok": true,
+            "detail": "All comparison sets matched the expected transitions"
+          }
+        ]
+      },
+      {
+        "batch": 17,
+        "seed": 1017,
+        "ok": true,
+        "checks": [
+          {
+            "name": "deterministic baseline report",
+            "ok": true,
+            "detail": "Two baseline reports were byte-identical"
+          },
+          {
+            "name": "baseline classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "current classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "comparison transitions",
+            "ok": true,
+            "detail": "All comparison sets matched the expected transitions"
+          }
+        ]
+      },
+      {
+        "batch": 18,
+        "seed": 1018,
+        "ok": true,
+        "checks": [
+          {
+            "name": "deterministic baseline report",
+            "ok": true,
+            "detail": "Two baseline reports were byte-identical"
+          },
+          {
+            "name": "baseline classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "current classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "comparison transitions",
+            "ok": true,
+            "detail": "All comparison sets matched the expected transitions"
+          }
+        ]
+      },
+      {
+        "batch": 19,
+        "seed": 1019,
+        "ok": true,
+        "checks": [
+          {
+            "name": "deterministic baseline report",
+            "ok": true,
+            "detail": "Two baseline reports were byte-identical"
+          },
+          {
+            "name": "baseline classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "current classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "comparison transitions",
+            "ok": true,
+            "detail": "All comparison sets matched the expected transitions"
+          }
+        ]
+      },
+      {
+        "batch": 20,
+        "seed": 1020,
+        "ok": true,
+        "checks": [
+          {
+            "name": "deterministic baseline report",
+            "ok": true,
+            "detail": "Two baseline reports were byte-identical"
+          },
+          {
+            "name": "baseline classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "current classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "comparison transitions",
+            "ok": true,
+            "detail": "All comparison sets matched the expected transitions"
+          }
+        ]
+      },
+      {
+        "batch": 21,
+        "seed": 1021,
+        "ok": true,
+        "checks": [
+          {
+            "name": "deterministic baseline report",
+            "ok": true,
+            "detail": "Two baseline reports were byte-identical"
+          },
+          {
+            "name": "baseline classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "current classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "comparison transitions",
+            "ok": true,
+            "detail": "All comparison sets matched the expected transitions"
+          }
+        ]
+      },
+      {
+        "batch": 22,
+        "seed": 1022,
+        "ok": true,
+        "checks": [
+          {
+            "name": "deterministic baseline report",
+            "ok": true,
+            "detail": "Two baseline reports were byte-identical"
+          },
+          {
+            "name": "baseline classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "current classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "comparison transitions",
+            "ok": true,
+            "detail": "All comparison sets matched the expected transitions"
+          }
+        ]
+      },
+      {
+        "batch": 23,
+        "seed": 1023,
+        "ok": true,
+        "checks": [
+          {
+            "name": "deterministic baseline report",
+            "ok": true,
+            "detail": "Two baseline reports were byte-identical"
+          },
+          {
+            "name": "baseline classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "current classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "comparison transitions",
+            "ok": true,
+            "detail": "All comparison sets matched the expected transitions"
+          }
+        ]
+      },
+      {
+        "batch": 24,
+        "seed": 1024,
+        "ok": true,
+        "checks": [
+          {
+            "name": "deterministic baseline report",
+            "ok": true,
+            "detail": "Two baseline reports were byte-identical"
+          },
+          {
+            "name": "baseline classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "current classifications",
+            "ok": true,
+            "detail": "All synthetic tests matched their expected classifications"
+          },
+          {
+            "name": "comparison transitions",
+            "ok": true,
+            "detail": "All comparison sets matched the expected transitions"
+          }
+        ]
+      }
+    ]
+  },
+  "idlePeriods": [
+    {
+      "startedAt": "2026-12-21T21:12:05.223Z",
+      "endedAt": "2026-12-21T23:28:31.427Z",
+      "reason": "No issue to fix; using verification for the rest of Phase 1"
+    },
+    {
+      "startedAt": "2026-12-22T02:41:34.629Z",
+      "endedAt": "2026-12-22T03:26:32.663Z",
+      "reason": "Phase 3: no further maintenance or verification scheduled"
+    }
+  ],
+  "openIssues": [],
+  "openIssueCount": 0,
+  "finalGate": {
+    "status": "OK",
+    "conditions": [
+      {
+        "status": "OK",
+        "metricKey": "new_reliability_rating",
+        "comparator": "GT",
+        "periodIndex": 1,
+        "errorThreshold": "1",
+        "actualValue": "1"
+      },
+      {
+        "status": "OK",
+        "metricKey": "new_security_rating",
+        "comparator": "GT",
+        "periodIndex": 1,
+        "errorThreshold": "1",
+        "actualValue": "1"
+      },
+      {
+        "status": "OK",
+        "metricKey": "new_maintainability_rating",
+        "comparator": "GT",
+        "periodIndex": 1,
+        "errorThreshold": "1",
+        "actualValue": "1"
+      },
+      {
+        "status": "OK",
+        "metricKey": "new_duplicated_lines_density",
+        "comparator": "GT",
+        "periodIndex": 1,
+        "errorThreshold": "3",
+        "actualValue": "0.0"
+      },
+      {
+        "status": "OK",
+        "metricKey": "new_security_hotspots_reviewed",
+        "comparator": "LT",
+        "periodIndex": 1,
+        "errorThreshold": "100",
+        "actualValue": "100.0"
+      }
+    ]
+  },
+  "phase3Gate": {
+    "status": "OK",
+    "conditions": [
+      {
+        "status": "OK",
+        "metricKey": "new_reliability_rating",
+        "comparator": "GT",
+        "periodIndex": 1,
+        "errorThreshold": "1",
+        "actualValue": "1"
+      },
+      {
+        "status": "OK",
+        "metricKey": "new_security_rating",
+        "comparator": "GT",
+        "periodIndex": 1,
+        "errorThreshold": "1",
+        "actualValue": "1"
+      },
+      {
+        "status": "OK",
+        "metricKey": "new_maintainability_rating",
+        "comparator": "GT",
+        "periodIndex": 1,
+        "errorThreshold": "1",
+        "actualValue": "1"
+      },
+      {
+        "status": "OK",
+        "metricKey": "new_duplicated_lines_density",
+        "comparator": "GT",
+        "periodIndex": 1,
+        "errorThreshold": "3",
+        "actualValue": "0.0"
+      },
+      {
+        "status": "OK",
+        "metricKey": "new_security_hotspots_reviewed",
+        "comparator": "LT",
+        "periodIndex": 1,
+        "errorThreshold": "100",
+        "actualValue": "100.0"
+      }
+    ]
+  },
+  "errors": {}
+}

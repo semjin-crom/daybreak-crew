@@ -68,4 +68,9 @@ Verification runs the real Flakebook CLI locally on seeded synthetic histories. 
 
 Node.js ESM, `node:test`, Omega 1.9.0, Tirion, and SonarQube Cloud. Run `npm test`.
 
+- Cookbook reference: Omega Cookbook 39 (crash-safe checkpoint / resume) informed the checkpoint saver and resume design in `crew/workflow.mjs`.
+- Cookbook reference: Omega Cookbook 41 (nightly scheduled runs) informed the patrol / phase / deadline design in `crew/supervise.mjs`.
+- Cookbook reference: Omega Cookbook 52 (coding agent as a worker) informed delegating every code change to the Tirion CLI worker in `crew/mechanic.mjs`.
+- Tool disclosure (orchestration side): Muse (Muse) was used to orchestrate the build — preparing briefs, coordinating, collecting evidence, and verifying results; all repository code changes themselves were made by Tirion or by the crew, through PRs gated by SonarQube.
+
 License: MIT (see [LICENSE](LICENSE)).

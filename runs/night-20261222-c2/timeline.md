@@ -1,0 +1,31 @@
+- 2026-12-21T16:35:31.430Z crew.shift.started — live
+- 2026-12-21T16:35:32.697Z workflow.started
+- 2026-12-21T16:35:32.699Z workflow.superstep.started
+- 2026-12-21T16:35:32.702Z workflow.step.started — input
+- 2026-12-21T16:35:32.710Z workflow.step.finished — input
+- 2026-12-21T16:35:32.743Z workflow.checkpointed
+- 2026-12-21T16:35:32.744Z workflow.superstep.started
+- 2026-12-21T16:35:32.745Z workflow.step.started — scout
+- 2026-12-21T16:35:49.176Z workflow.step.finished — scout
+- 2026-12-21T16:35:49.204Z workflow.checkpointed
+- 2026-12-21T16:35:49.205Z workflow.superstep.started
+- 2026-12-21T16:35:49.206Z workflow.step.started — select
+- 2026-12-21T16:35:49.213Z workflow.step.finished — select
+- 2026-12-21T16:35:49.238Z workflow.checkpointed
+- 2026-12-21T16:35:49.239Z workflow.superstep.started
+- 2026-12-21T16:35:49.239Z workflow.step.started — fix
+- 2026-12-21T16:35:50.907Z crew.effect.started — branch — daybreak/night-20261222-c2
+- 2026-12-21T16:36:33.706Z crew.effect.done — branch — daybreak/night-20261222-c2
+- 2026-12-21T16:36:34.001Z workflow.step.finished — fix
+- 2026-12-21T16:36:34.027Z workflow.checkpointed
+- 2026-12-21T16:36:34.027Z workflow.superstep.started
+- 2026-12-21T16:36:34.028Z workflow.step.started — steward
+- 2026-12-21T16:36:44.378Z workflow.step.finished — steward
+- 2026-12-21T16:36:44.404Z workflow.checkpointed
+- 2026-12-21T16:36:44.405Z workflow.superstep.started
+- 2026-12-21T16:36:44.406Z workflow.step.started — output
+- 2026-12-21T16:36:44.407Z workflow.step.finished — output
+- 2026-12-21T16:36:44.433Z workflow.checkpointed
+- 2026-12-21T16:36:44.497Z workflow.checkpointed
+- 2026-12-21T16:36:44.499Z workflow.finished
+- 2026-12-21T16:36:44.502Z crew.shift.finished — deferred

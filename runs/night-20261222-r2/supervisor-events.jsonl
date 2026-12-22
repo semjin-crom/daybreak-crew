@@ -1,0 +1,32 @@
+{"ts":"2026-12-21T17:47:52.505Z","kind":"running","message":"Shift night-20261222-r2; deadline 2026-12-22T00:02:52.499Z"}
+{"ts":"2026-12-21T17:47:52.519Z","kind":"phase","message":"Entered Phase 1"}
+{"ts":"2026-12-21T17:47:52.524Z","kind":"cycle-started","message":"night-20261222-r2-c1"}
+{"ts":"2026-12-21T17:50:08.646Z","kind":"cycle-finished","message":"night-20261222-r2-c1: merged","cycle":{"n":1,"cycleId":"night-20261222-r2-c1","status":"merged","issueKey":"AaKZF5GZPLzjtY19LkM5","prUrl":"https://github.com/semjin-crom/daybreak-crew/pull/8","reason":null}}
+{"ts":"2026-12-21T17:50:11.119Z","kind":"janitor-done","message":"Reset tracked changes, switched to main, and fast-forward pulled origin/main"}
+{"ts":"2026-12-21T18:05:11.135Z","kind":"cycle-started","message":"night-20261222-r2-c2"}
+{"ts":"2026-12-21T18:07:42.810Z","kind":"cycle-finished","message":"night-20261222-r2-c2: merged","cycle":{"n":2,"cycleId":"night-20261222-r2-c2","status":"merged","issueKey":"AaKZF5H1PLzjtY19LkM6","prUrl":"https://github.com/semjin-crom/daybreak-crew/pull/9","reason":null}}
+{"ts":"2026-12-21T18:07:46.123Z","kind":"janitor-done","message":"Reset tracked changes, switched to main, and fast-forward pulled origin/main"}
+{"ts":"2026-12-21T18:22:46.157Z","kind":"cycle-started","message":"night-20261222-r2-c3"}
+{"ts":"2026-12-21T18:25:12.691Z","kind":"cycle-finished","message":"night-20261222-r2-c3: merged","cycle":{"n":3,"cycleId":"night-20261222-r2-c3","status":"merged","issueKey":"AaKZF5H3PLzjtY19LkM7","prUrl":"https://github.com/semjin-crom/daybreak-crew/pull/10","reason":null}}
+{"ts":"2026-12-21T18:25:16.248Z","kind":"janitor-done","message":"Reset tracked changes, switched to main, and fast-forward pulled origin/main"}
+{"ts":"2026-12-21T18:40:16.334Z","kind":"cycle-started","message":"night-20261222-r2-c4"}
+{"ts":"2026-12-21T18:40:53.283Z","kind":"cycle-finished","message":"night-20261222-r2-c4: nothing-to-do","cycle":{"n":4,"cycleId":"night-20261222-r2-c4","status":"nothing-to-do","issueKey":null,"prUrl":null,"reason":"No Sonar issue JSON was supplied to triage."}}
+{"ts":"2026-12-21T18:40:53.400Z","kind":"IDLE","message":"No issue to fix; using verification for the rest of Phase 1"}
+{"ts":"2026-12-21T18:40:54.133Z","kind":"janitor-skipped","message":"Main checkout has no tracked changes"}
+{"ts":"2026-12-21T18:55:54.154Z","kind":"verify-started","message":"Batch 1 (seed 1001)"}
+{"ts":"2026-12-21T18:55:55.279Z","kind":"verify-finished","message":"Batch 1: ok","batch":1,"seed":1001,"ok":true}
+{"ts":"2026-12-21T19:40:22.230Z","kind":"lock-takeover","message":"Replaced stale supervisor lock for PID 22337"}
+{"ts":"2026-12-21T19:40:22.251Z","kind":"running","message":"Shift night-20261222-r2; deadline 2026-12-22T00:02:52.499Z"}
+{"ts":"2026-12-21T19:40:22.253Z","kind":"verify-started","message":"Batch 2 (seed 1002)"}
+{"ts":"2026-12-21T19:40:22.788Z","kind":"verify-finished","message":"Batch 2: ok","batch":2,"seed":1002,"ok":true}
+{"ts":"2026-12-21T19:55:22.831Z","kind":"verify-started","message":"Batch 3 (seed 1003)"}
+{"ts":"2026-12-21T19:55:23.436Z","kind":"verify-finished","message":"Batch 3: ok","batch":3,"seed":1003,"ok":true}
+{"ts":"2026-12-21T20:10:23.441Z","kind":"verify-started","message":"Batch 4 (seed 1004)"}
+{"ts":"2026-12-21T20:10:24.100Z","kind":"verify-finished","message":"Batch 4: ok","batch":4,"seed":1004,"ok":true}
+{"ts":"2026-12-21T20:25:24.125Z","kind":"verify-started","message":"Batch 5 (seed 1005)"}
+{"ts":"2026-12-21T20:25:24.830Z","kind":"verify-finished","message":"Batch 5: ok","batch":5,"seed":1005,"ok":true}
+{"ts":"2026-12-21T20:40:24.880Z","kind":"verify-started","message":"Batch 6 (seed 1006)"}
+{"ts":"2026-12-21T20:40:25.598Z","kind":"verify-finished","message":"Batch 6: ok","batch":6,"seed":1006,"ok":true}
+{"ts":"2026-12-21T20:55:25.628Z","kind":"verify-started","message":"Batch 7 (seed 1007)"}
+{"ts":"2026-12-21T20:55:26.256Z","kind":"verify-finished","message":"Batch 7: ok","batch":7,"seed":1007,"ok":true}
+{"ts":"2026-12-21T21:03:46.286Z","kind":"terminated","message":"SIGTERM"}

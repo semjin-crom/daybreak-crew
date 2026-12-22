@@ -1,0 +1,20 @@
+- 2026-12-21T16:30:31.348Z running: Shift night-20261222; deadline 2026-12-21T22:45:31.322Z
+- 2026-12-21T16:30:31.352Z phase: Entered Phase 1
+- 2026-12-21T16:30:31.354Z cycle-started: night-20261222-c1
+- 2026-12-21T16:31:54.518Z cycle-finished: night-20261222-c1: deferred
+- 2026-12-21T16:31:54.707Z janitor-failed: Refusing cleanup with tracked runs/
+- 2026-12-21T16:35:26.732Z lock-takeover: Replaced stale supervisor lock for PID 35748
+- 2026-12-21T16:35:26.737Z running: Shift night-20261222; deadline 2026-12-21T22:45:31.322Z
+- 2026-12-21T16:35:26.739Z cycle-started: night-20261222-c2
+- 2026-12-21T16:36:44.560Z cycle-finished: night-20261222-c2: deferred
+- 2026-12-21T16:36:47.736Z janitor-done: Reset tracked changes, switched to main, and fast-forward pulled origin/main
+- 2026-12-21T17:14:45.146Z lock-takeover: Replaced stale supervisor lock for PID 41695
+- 2026-12-21T17:14:45.176Z running: Shift night-20261222; deadline 2026-12-21T22:45:31.322Z
+- 2026-12-21T17:14:45.178Z cycle-started: night-20261222-c3
+- 2026-12-21T17:16:02.754Z cycle-finished: night-20261222-c3: deferred
+- 2026-12-21T17:16:04.825Z janitor-done: Reset tracked changes, switched to main, and fast-forward pulled origin/main
+- 2026-12-21T17:31:04.927Z cycle-started: night-20261222-c4
+- 2026-12-21T17:32:24.812Z cycle-finished: night-20261222-c4: deferred
+- 2026-12-21T17:32:27.165Z janitor-done: Reset tracked changes, switched to main, and fast-forward pulled origin/main
+- 2026-12-21T17:47:26.741Z terminated: SIGTERM
+- 2026-12-21T17:47:43Z operator-note: Run 1 stopped by operator decision (Kagaya, 2026-12-22 02:36 JST) to switch to a clean, intervention-free Run 2 (night-20261222-r2). Run 1 had human interventions during the run (PR #5 janitor fix) and a VM-reboot split, so it is kept as honest evidence only. All runs/ evidence for this shift is preserved unchanged.

@@ -1,0 +1,19 @@
+{"ts":"2026-12-21T16:30:31.348Z","kind":"running","message":"Shift night-20261222; deadline 2026-12-21T22:45:31.322Z"}
+{"ts":"2026-12-21T16:30:31.352Z","kind":"phase","message":"Entered Phase 1"}
+{"ts":"2026-12-21T16:30:31.354Z","kind":"cycle-started","message":"night-20261222-c1"}
+{"ts":"2026-12-21T16:31:54.518Z","kind":"cycle-finished","message":"night-20261222-c1: deferred","cycle":{"n":1,"cycleId":"night-20261222-c1","status":"deferred","issueKey":"AaKZF5GZPLzjtY19LkM5","prUrl":null,"reason":"Diff failed policy"}}
+{"ts":"2026-12-21T16:31:54.707Z","kind":"janitor-failed","message":"Refusing cleanup with tracked runs/"}
+{"ts":"2026-12-21T16:35:26.732Z","kind":"lock-takeover","message":"Replaced stale supervisor lock for PID 35748"}
+{"ts":"2026-12-21T16:35:26.737Z","kind":"running","message":"Shift night-20261222; deadline 2026-12-21T22:45:31.322Z"}
+{"ts":"2026-12-21T16:35:26.739Z","kind":"cycle-started","message":"night-20261222-c2"}
+{"ts":"2026-12-21T16:36:44.560Z","kind":"cycle-finished","message":"night-20261222-c2: deferred","cycle":{"n":2,"cycleId":"night-20261222-c2","status":"deferred","issueKey":"AaKZF5H3PLzjtY19LkM7","prUrl":null,"reason":"Diff failed policy"}}
+{"ts":"2026-12-21T16:36:47.736Z","kind":"janitor-done","message":"Reset tracked changes, switched to main, and fast-forward pulled origin/main"}
+{"ts":"2026-12-21T17:14:45.146Z","kind":"lock-takeover","message":"Replaced stale supervisor lock for PID 41695"}
+{"ts":"2026-12-21T17:14:45.176Z","kind":"running","message":"Shift night-20261222; deadline 2026-12-21T22:45:31.322Z"}
+{"ts":"2026-12-21T17:14:45.178Z","kind":"cycle-started","message":"night-20261222-c3"}
+{"ts":"2026-12-21T17:16:02.754Z","kind":"cycle-finished","message":"night-20261222-c3: deferred","cycle":{"n":3,"cycleId":"night-20261222-c3","status":"deferred","issueKey":"AaKZF5GZPLzjtY19LkM5","prUrl":null,"reason":"Diff failed policy"}}
+{"ts":"2026-12-21T17:16:04.825Z","kind":"janitor-done","message":"Reset tracked changes, switched to main, and fast-forward pulled origin/main"}
+{"ts":"2026-12-21T17:31:04.927Z","kind":"cycle-started","message":"night-20261222-c4"}
+{"ts":"2026-12-21T17:32:24.812Z","kind":"cycle-finished","message":"night-20261222-c4: deferred","cycle":{"n":4,"cycleId":"night-20261222-c4","status":"deferred","issueKey":"AaKZF5H7PLzjtY19LkM9","prUrl":null,"reason":"Diff failed policy"}}
+{"ts":"2026-12-21T17:32:27.165Z","kind":"janitor-done","message":"Reset tracked changes, switched to main, and fast-forward pulled origin/main"}
+{"ts":"2026-12-21T17:47:26.741Z","kind":"terminated","message":"SIGTERM"}

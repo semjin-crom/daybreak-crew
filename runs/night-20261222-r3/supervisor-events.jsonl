@@ -1,0 +1,73 @@
+{"ts":"2026-12-21T21:11:32.563Z","kind":"running","message":"Shift night-20261222-r3; deadline 2026-12-22T03:26:32.542Z"}
+{"ts":"2026-12-21T21:11:32.566Z","kind":"phase","message":"Entered Phase 1"}
+{"ts":"2026-12-21T21:11:32.567Z","kind":"cycle-started","message":"night-20261222-r3-c1"}
+{"ts":"2026-12-21T21:12:05.222Z","kind":"cycle-finished","message":"night-20261222-r3-c1: nothing-to-do","cycle":{"n":1,"cycleId":"night-20261222-r3-c1","status":"nothing-to-do","issueKey":null,"prUrl":null,"reason":"No Sonar issue JSON was supplied."}}
+{"ts":"2026-12-21T21:12:05.224Z","kind":"IDLE","message":"No issue to fix; using verification for the rest of Phase 1"}
+{"ts":"2026-12-21T21:12:05.318Z","kind":"janitor-skipped","message":"Main checkout has no tracked changes"}
+{"ts":"2026-12-21T21:27:05.344Z","kind":"verify-started","message":"Batch 1 (seed 1001)"}
+{"ts":"2026-12-21T21:27:06.273Z","kind":"verify-finished","message":"Batch 1: ok","batch":1,"seed":1001,"ok":true}
+{"ts":"2026-12-21T21:42:06.338Z","kind":"verify-started","message":"Batch 2 (seed 1002)"}
+{"ts":"2026-12-21T21:42:07.223Z","kind":"verify-finished","message":"Batch 2: ok","batch":2,"seed":1002,"ok":true}
+{"ts":"2026-12-21T21:57:07.340Z","kind":"verify-started","message":"Batch 3 (seed 1003)"}
+{"ts":"2026-12-21T21:57:08.575Z","kind":"verify-finished","message":"Batch 3: ok","batch":3,"seed":1003,"ok":true}
+{"ts":"2026-12-21T22:12:08.636Z","kind":"verify-started","message":"Batch 4 (seed 1004)"}
+{"ts":"2026-12-21T22:12:09.612Z","kind":"verify-finished","message":"Batch 4: ok","batch":4,"seed":1004,"ok":true}
+{"ts":"2026-12-21T22:27:09.695Z","kind":"verify-started","message":"Batch 5 (seed 1005)"}
+{"ts":"2026-12-21T22:27:10.561Z","kind":"verify-finished","message":"Batch 5: ok","batch":5,"seed":1005,"ok":true}
+{"ts":"2026-12-21T22:42:10.570Z","kind":"verify-started","message":"Batch 6 (seed 1006)"}
+{"ts":"2026-12-21T22:42:11.342Z","kind":"verify-finished","message":"Batch 6: ok","batch":6,"seed":1006,"ok":true}
+{"ts":"2026-12-21T22:57:11.391Z","kind":"verify-started","message":"Batch 7 (seed 1007)"}
+{"ts":"2026-12-21T22:57:12.262Z","kind":"verify-finished","message":"Batch 7: ok","batch":7,"seed":1007,"ok":true}
+{"ts":"2026-12-21T23:12:12.277Z","kind":"verify-started","message":"Batch 8 (seed 1008)"}
+{"ts":"2026-12-21T23:12:13.086Z","kind":"verify-finished","message":"Batch 8: ok","batch":8,"seed":1008,"ok":true}
+{"ts":"2026-12-21T23:28:31.395Z","kind":"lock-takeover","message":"Replaced stale supervisor lock for PID 2818"}
+{"ts":"2026-12-21T23:28:31.431Z","kind":"running","message":"Shift night-20261222-r3; deadline 2026-12-22T03:26:32.542Z"}
+{"ts":"2026-12-21T23:28:31.436Z","kind":"verify-started","message":"Batch 9 (seed 1009)"}
+{"ts":"2026-12-21T23:28:32.372Z","kind":"verify-finished","message":"Batch 9: ok","batch":9,"seed":1009,"ok":true}
+{"ts":"2026-12-21T23:38:16.829Z","kind":"lock-takeover","message":"Replaced stale supervisor lock for PID 1979"}
+{"ts":"2026-12-21T23:38:16.863Z","kind":"running","message":"Shift night-20261222-r3; deadline 2026-12-22T03:26:32.542Z"}
+{"ts":"2026-12-21T23:38:16.866Z","kind":"verify-started","message":"Batch 10 (seed 1010)"}
+{"ts":"2026-12-21T23:38:17.580Z","kind":"verify-finished","message":"Batch 10: ok","batch":10,"seed":1010,"ok":true}
+{"ts":"2026-12-21T23:48:15.278Z","kind":"lock-takeover","message":"Replaced stale supervisor lock for PID 3526"}
+{"ts":"2026-12-21T23:48:15.319Z","kind":"running","message":"Shift night-20261222-r3; deadline 2026-12-22T03:26:32.542Z"}
+{"ts":"2026-12-21T23:48:15.322Z","kind":"verify-started","message":"Batch 11 (seed 1011)"}
+{"ts":"2026-12-21T23:48:16.090Z","kind":"verify-finished","message":"Batch 11: ok","batch":11,"seed":1011,"ok":true}
+{"ts":"2026-12-21T23:58:14.004Z","kind":"lock-takeover","message":"Replaced stale supervisor lock for PID 4795"}
+{"ts":"2026-12-21T23:58:14.032Z","kind":"running","message":"Shift night-20261222-r3; deadline 2026-12-22T03:26:32.542Z"}
+{"ts":"2026-12-21T23:58:14.034Z","kind":"verify-started","message":"Batch 12 (seed 1012)"}
+{"ts":"2026-12-21T23:58:14.860Z","kind":"verify-finished","message":"Batch 12: ok","batch":12,"seed":1012,"ok":true}
+{"ts":"2026-12-22T00:05:13.804Z","kind":"lock-takeover","message":"Replaced stale supervisor lock for PID 6185"}
+{"ts":"2026-12-22T00:05:13.841Z","kind":"running","message":"Shift night-20261222-r3; deadline 2026-12-22T03:26:32.542Z"}
+{"ts":"2026-12-22T00:05:13.844Z","kind":"verify-started","message":"Batch 13 (seed 1013)"}
+{"ts":"2026-12-22T00:05:14.870Z","kind":"verify-finished","message":"Batch 13: ok","batch":13,"seed":1013,"ok":true}
+{"ts":"2026-12-22T00:20:14.885Z","kind":"verify-started","message":"Batch 14 (seed 1014)"}
+{"ts":"2026-12-22T00:20:16.535Z","kind":"verify-finished","message":"Batch 14: ok","batch":14,"seed":1014,"ok":true}
+{"ts":"2026-12-22T00:35:16.584Z","kind":"verify-started","message":"Batch 15 (seed 1015)"}
+{"ts":"2026-12-22T00:35:17.565Z","kind":"verify-finished","message":"Batch 15: ok","batch":15,"seed":1015,"ok":true}
+{"ts":"2026-12-22T00:50:17.633Z","kind":"verify-started","message":"Batch 16 (seed 1016)"}
+{"ts":"2026-12-22T00:50:18.885Z","kind":"verify-finished","message":"Batch 16: ok","batch":16,"seed":1016,"ok":true}
+{"ts":"2026-12-22T01:05:19.134Z","kind":"verify-started","message":"Batch 17 (seed 1017)"}
+{"ts":"2026-12-22T01:05:21.037Z","kind":"verify-finished","message":"Batch 17: ok","batch":17,"seed":1017,"ok":true}
+{"ts":"2026-12-22T01:11:32.549Z","kind":"phase","message":"Entered Phase 2"}
+{"ts":"2026-12-22T01:11:32.570Z","kind":"verify-started","message":"Batch 18 (seed 1018)"}
+{"ts":"2026-12-22T01:11:33.338Z","kind":"verify-finished","message":"Batch 18: ok","batch":18,"seed":1018,"ok":true}
+{"ts":"2026-12-22T01:19:25.993Z","kind":"lock-takeover","message":"Replaced stale supervisor lock for PID 7841"}
+{"ts":"2026-12-22T01:19:26.036Z","kind":"running","message":"Shift night-20261222-r3; deadline 2026-12-22T03:26:32.542Z"}
+{"ts":"2026-12-22T01:19:26.040Z","kind":"verify-started","message":"Batch 19 (seed 1019)"}
+{"ts":"2026-12-22T01:19:26.767Z","kind":"verify-finished","message":"Batch 19: ok","batch":19,"seed":1019,"ok":true}
+{"ts":"2026-12-22T01:34:26.770Z","kind":"verify-started","message":"Batch 20 (seed 1020)"}
+{"ts":"2026-12-22T01:34:27.614Z","kind":"verify-finished","message":"Batch 20: ok","batch":20,"seed":1020,"ok":true}
+{"ts":"2026-12-22T01:49:27.632Z","kind":"verify-started","message":"Batch 21 (seed 1021)"}
+{"ts":"2026-12-22T01:49:29.308Z","kind":"verify-finished","message":"Batch 21: ok","batch":21,"seed":1021,"ok":true}
+{"ts":"2026-12-22T02:04:29.321Z","kind":"verify-started","message":"Batch 22 (seed 1022)"}
+{"ts":"2026-12-22T02:04:30.285Z","kind":"verify-finished","message":"Batch 22: ok","batch":22,"seed":1022,"ok":true}
+{"ts":"2026-12-22T02:19:30.294Z","kind":"verify-started","message":"Batch 23 (seed 1023)"}
+{"ts":"2026-12-22T02:19:31.075Z","kind":"verify-finished","message":"Batch 23: ok","batch":23,"seed":1023,"ok":true}
+{"ts":"2026-12-22T02:34:31.082Z","kind":"verify-started","message":"Batch 24 (seed 1024)"}
+{"ts":"2026-12-22T02:34:32.004Z","kind":"verify-finished","message":"Batch 24: ok","batch":24,"seed":1024,"ok":true}
+{"ts":"2026-12-22T02:41:32.544Z","kind":"phase","message":"Entered Phase 3"}
+{"ts":"2026-12-22T02:41:33.381Z","kind":"gate","message":"Main quality gate: OK"}
+{"ts":"2026-12-22T02:41:34.627Z","kind":"report-generated","message":"Phase 3 Morning Report generated"}
+{"ts":"2026-12-22T02:41:34.631Z","kind":"IDLE","message":"Phase 3: no further maintenance or verification scheduled"}
+{"ts":"2026-12-22T03:26:34.409Z","kind":"report-generated","message":"Final Morning Report generated"}
+{"ts":"2026-12-22T03:26:34.424Z","kind":"completed","message":"Shift deadline reached"}
