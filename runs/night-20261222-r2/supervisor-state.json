@@ -1,0 +1,90 @@
+{
+  "shiftId": "night-20261222-r2",
+  "startedAt": "2026-12-21T17:47:52.499Z",
+  "deadlineAt": "2026-12-22T00:02:52.499Z",
+  "status": "terminated",
+  "phase": 1,
+  "cycles": [
+    {
+      "n": 1,
+      "cycleId": "night-20261222-r2-c1",
+      "status": "merged",
+      "issueKey": "AaKZF5GZPLzjtY19LkM5",
+      "prUrl": "https://github.com/semjin-crom/daybreak-crew/pull/8",
+      "reason": null
+    },
+    {
+      "n": 2,
+      "cycleId": "night-20261222-r2-c2",
+      "status": "merged",
+      "issueKey": "AaKZF5H1PLzjtY19LkM6",
+      "prUrl": "https://github.com/semjin-crom/daybreak-crew/pull/9",
+      "reason": null
+    },
+    {
+      "n": 3,
+      "cycleId": "night-20261222-r2-c3",
+      "status": "merged",
+      "issueKey": "AaKZF5H3PLzjtY19LkM7",
+      "prUrl": "https://github.com/semjin-crom/daybreak-crew/pull/10",
+      "reason": null
+    },
+    {
+      "n": 4,
+      "cycleId": "night-20261222-r2-c4",
+      "status": "nothing-to-do",
+      "issueKey": null,
+      "prUrl": null,
+      "reason": "No Sonar issue JSON was supplied to triage."
+    }
+  ],
+  "tirionLaunches": 11,
+  "fixJobs": 3,
+  "verifyBatches": [
+    {
+      "batch": 1,
+      "seed": 1001,
+      "ok": true
+    },
+    {
+      "batch": 2,
+      "seed": 1002,
+      "ok": true
+    },
+    {
+      "batch": 3,
+      "seed": 1003,
+      "ok": true
+    },
+    {
+      "batch": 4,
+      "seed": 1004,
+      "ok": true
+    },
+    {
+      "batch": 5,
+      "seed": 1005,
+      "ok": true
+    },
+    {
+      "batch": 6,
+      "seed": 1006,
+      "ok": true
+    },
+    {
+      "batch": 7,
+      "seed": 1007,
+      "ok": true
+    }
+  ],
+  "idlePeriods": [
+    {
+      "startedAt": "2026-12-21T18:40:53.398Z",
+      "endedAt": "2026-12-21T19:40:22.249Z",
+      "reason": "No issue to fix; using verification for the rest of Phase 1"
+    }
+  ],
+  "finalGate": null,
+  "reportGeneratedAt": null,
+  "endedAt": "2026-12-21T21:03:46.279Z"
+}

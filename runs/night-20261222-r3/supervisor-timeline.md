@@ -1,0 +1,79 @@
+- 2026-12-21T21:11:32.563Z running: Shift night-20261222-r3; deadline 2026-12-22T03:26:32.542Z
+- 2026-12-21T21:11:32.566Z phase: Entered Phase 1
+- 2026-12-21T21:11:32.567Z cycle-started: night-20261222-r3-c1
+- 2026-12-21T21:12:05.222Z cycle-finished: night-20261222-r3-c1: nothing-to-do
+- 2026-12-21T21:12:05.224Z IDLE: No issue to fix; using verification for the rest of Phase 1
+- 2026-12-21T21:12:05.318Z janitor-skipped: Main checkout has no tracked changes
+- 2026-12-21T21:27:05.344Z verify-started: Batch 1 (seed 1001)
+- 2026-12-21T21:27:06.273Z verify-finished: Batch 1: ok
+- 2026-12-21T21:42:06.338Z verify-started: Batch 2 (seed 1002)
+- 2026-12-21T21:42:07.223Z verify-finished: Batch 2: ok
+- 2026-12-21T21:57:07.340Z verify-started: Batch 3 (seed 1003)
+- 2026-12-21T21:57:08.575Z verify-finished: Batch 3: ok
+- 2026-12-21T22:12:08.636Z verify-started: Batch 4 (seed 1004)
+- 2026-12-21T22:12:09.612Z verify-finished: Batch 4: ok
+- 2026-12-21T22:27:09.695Z verify-started: Batch 5 (seed 1005)
+- 2026-12-21T22:27:10.561Z verify-finished: Batch 5: ok
+- 2026-12-21T22:42:10.570Z verify-started: Batch 6 (seed 1006)
+- 2026-12-21T22:42:11.342Z verify-finished: Batch 6: ok
+- 2026-12-21T22:57:11.391Z verify-started: Batch 7 (seed 1007)
+- 2026-12-21T22:57:12.262Z verify-finished: Batch 7: ok
+- 2026-12-21T23:12:12.277Z verify-started: Batch 8 (seed 1008)
+- 2026-12-21T23:12:13.086Z verify-finished: Batch 8: ok
+- 2026-12-21T23:28:31.395Z lock-takeover: Replaced stale supervisor lock for PID 2818
+- 2026-12-21T23:28:31.431Z running: Shift night-20261222-r3; deadline 2026-12-22T03:26:32.542Z
+- 2026-12-21T23:28:31.436Z verify-started: Batch 9 (seed 1009)
+- 2026-12-21T23:28:32.372Z verify-finished: Batch 9: ok
+- 2026-12-21T23:30:04.000Z operator-note: Reviver detected supervisor down; restarted unchanged (setsid+nohup); startedAt/deadlineAt unchanged.
+- 2026-12-21T23:38:16.829Z lock-takeover: Replaced stale supervisor lock for PID 1979
+- 2026-12-21T23:38:16.863Z running: Shift night-20261222-r3; deadline 2026-12-22T03:26:32.542Z
+- 2026-12-21T23:38:16.866Z verify-started: Batch 10 (seed 1010)
+- 2026-12-21T23:38:17.580Z verify-finished: Batch 10: ok
+- 2026-12-21T23:40:04.000Z operator-note: Reviver detected supervisor down; restarted unchanged (setsid+nohup); startedAt/deadlineAt unchanged.
+- 2026-12-21T23:48:15.278Z lock-takeover: Replaced stale supervisor lock for PID 3526
+- 2026-12-21T23:48:15.319Z running: Shift night-20261222-r3; deadline 2026-12-22T03:26:32.542Z
+- 2026-12-21T23:48:15.322Z verify-started: Batch 11 (seed 1011)
+- 2026-12-21T23:48:16.090Z verify-finished: Batch 11: ok
+- 2026-12-21T23:48:58.000Z operator-note: Reviver detected supervisor down; restarted unchanged (setsid+nohup); startedAt/deadlineAt unchanged.
+- 2026-12-21T23:58:14.004Z lock-takeover: Replaced stale supervisor lock for PID 4795
+- 2026-12-21T23:58:14.032Z running: Shift night-20261222-r3; deadline 2026-12-22T03:26:32.542Z
+- 2026-12-21T23:58:14.034Z verify-started: Batch 12 (seed 1012)
+- 2026-12-21T23:58:14.860Z verify-finished: Batch 12: ok
+- 2026-12-22T00:00:19.000Z operator-note: Reviver detected supervisor down; restarted unchanged (setsid+nohup); startedAt/deadlineAt unchanged.
+- 2026-12-22T00:05:13.804Z lock-takeover: Replaced stale supervisor lock for PID 6185
+- 2026-12-22T00:05:13.841Z running: Shift night-20261222-r3; deadline 2026-12-22T03:26:32.542Z
+- 2026-12-22T00:05:13.844Z verify-started: Batch 13 (seed 1013)
+- 2026-12-22T00:05:14.870Z verify-finished: Batch 13: ok
+- 2026-12-22T00:07:30.000Z operator-note: Supervisor launch migrated to systemd user service (daybreak-r3.service, Main PID 7841 under user manager PID 7578). Reviver-spawned setsid+nohup instances (PIDs 1979/3526/4795/6185) each died within minutes, apparently reaped with their cron session; the original subagent-spawned instance survived until a VM reboot. dbus/logind/user@0 were started to provide the user-manager substrate; linger enabled for root. startedAt/deadlineAt unchanged; restart-only policy unchanged.
+- 2026-12-22T00:20:14.885Z verify-started: Batch 14 (seed 1014)
+- 2026-12-22T00:20:16.535Z verify-finished: Batch 14: ok
+- 2026-12-22T00:35:16.584Z verify-started: Batch 15 (seed 1015)
+- 2026-12-22T00:35:17.565Z verify-finished: Batch 15: ok
+- 2026-12-22T00:50:17.633Z verify-started: Batch 16 (seed 1016)
+- 2026-12-22T00:50:18.885Z verify-finished: Batch 16: ok
+- 2026-12-22T01:05:19.134Z verify-started: Batch 17 (seed 1017)
+- 2026-12-22T01:05:21.037Z verify-finished: Batch 17: ok
+- 2026-12-22T01:11:32.549Z phase: Entered Phase 2
+- 2026-12-22T01:11:32.570Z verify-started: Batch 18 (seed 1018)
+- 2026-12-22T01:11:33.338Z verify-finished: Batch 18: ok
+- 2026-12-22T01:19:25.993Z lock-takeover: Replaced stale supervisor lock for PID 7841
+- 2026-12-22T01:19:26.036Z running: Shift night-20261222-r3; deadline 2026-12-22T03:26:32.542Z
+- 2026-12-22T01:19:26.040Z verify-started: Batch 19 (seed 1019)
+- 2026-12-22T01:19:26.767Z verify-finished: Batch 19: ok
+- 2026-12-22T01:21:03.000Z operator-note: Reviver detected supervisor down; restarted unchanged via systemd user service (daybreak-r3.service); startedAt/deadlineAt unchanged.
+- 2026-12-22T01:34:26.770Z verify-started: Batch 20 (seed 1020)
+- 2026-12-22T01:34:27.614Z verify-finished: Batch 20: ok
+- 2026-12-22T01:49:27.632Z verify-started: Batch 21 (seed 1021)
+- 2026-12-22T01:49:29.308Z verify-finished: Batch 21: ok
+- 2026-12-22T02:04:29.321Z verify-started: Batch 22 (seed 1022)
+- 2026-12-22T02:04:30.285Z verify-finished: Batch 22: ok
+- 2026-12-22T02:19:30.294Z verify-started: Batch 23 (seed 1023)
+- 2026-12-22T02:19:31.075Z verify-finished: Batch 23: ok
+- 2026-12-22T02:34:31.082Z verify-started: Batch 24 (seed 1024)
+- 2026-12-22T02:34:32.004Z verify-finished: Batch 24: ok
+- 2026-12-22T02:41:32.544Z phase: Entered Phase 3
+- 2026-12-22T02:41:33.381Z gate: Main quality gate: OK
+- 2026-12-22T02:41:34.627Z report-generated: Phase 3 Morning Report generated
+- 2026-12-22T02:41:34.631Z IDLE: Phase 3: no further maintenance or verification scheduled
+- 2026-12-22T03:26:34.409Z report-generated: Final Morning Report generated
+- 2026-12-22T03:26:34.424Z completed: Shift deadline reached

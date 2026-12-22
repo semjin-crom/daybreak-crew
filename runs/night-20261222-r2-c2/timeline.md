@@ -1,0 +1,39 @@
+- 2026-12-21T18:05:19.020Z crew.shift.started — live
+- 2026-12-21T18:05:20.498Z workflow.started
+- 2026-12-21T18:05:20.500Z workflow.superstep.started
+- 2026-12-21T18:05:20.502Z workflow.step.started — input
+- 2026-12-21T18:05:20.509Z workflow.step.finished — input
+- 2026-12-21T18:05:20.541Z workflow.checkpointed
+- 2026-12-21T18:05:20.544Z workflow.superstep.started
+- 2026-12-21T18:05:20.553Z workflow.step.started — scout
+- 2026-12-21T18:05:42.132Z workflow.step.finished — scout
+- 2026-12-21T18:05:42.213Z workflow.checkpointed
+- 2026-12-21T18:05:42.214Z workflow.superstep.started
+- 2026-12-21T18:05:42.215Z workflow.step.started — select
+- 2026-12-21T18:05:42.224Z workflow.step.finished — select
+- 2026-12-21T18:05:42.263Z workflow.checkpointed
+- 2026-12-21T18:05:42.264Z workflow.superstep.started
+- 2026-12-21T18:05:42.265Z workflow.step.started — fix
+- 2026-12-21T18:05:44.251Z crew.effect.started — branch — daybreak/night-20261222-r2-c2
+- 2026-12-21T18:06:32.224Z crew.effect.done — branch — daybreak/night-20261222-r2-c2
+- 2026-12-21T18:06:41.326Z crew.effect.started — commit — daybreak/night-20261222-r2-c2
+- 2026-12-21T18:06:41.494Z crew.effect.done — commit — daybreak/night-20261222-r2-c2
+- 2026-12-21T18:06:41.703Z crew.effect.started — push — daybreak/night-20261222-r2-c2
+- 2026-12-21T18:06:45.717Z crew.effect.done — push — daybreak/night-20261222-r2-c2
+- 2026-12-21T18:06:45.765Z crew.effect.started — pr — daybreak/night-20261222-r2-c2
+- 2026-12-21T18:06:48.837Z crew.effect.done — pr — daybreak/night-20261222-r2-c2
+- 2026-12-21T18:07:16.240Z workflow.step.finished — fix
+- 2026-12-21T18:07:16.305Z workflow.checkpointed
+- 2026-12-21T18:07:16.306Z workflow.superstep.started
+- 2026-12-21T18:07:16.307Z workflow.step.started — steward
+- 2026-12-21T18:07:36.554Z workflow.step.finished — steward
+- 2026-12-21T18:07:36.584Z workflow.checkpointed
+- 2026-12-21T18:07:36.585Z workflow.superstep.started
+- 2026-12-21T18:07:36.586Z workflow.step.started — output
+- 2026-12-21T18:07:36.587Z workflow.step.finished — output
+- 2026-12-21T18:07:36.627Z workflow.checkpointed
+- 2026-12-21T18:07:36.673Z workflow.checkpointed
+- 2026-12-21T18:07:36.674Z workflow.finished
+- 2026-12-21T18:07:36.726Z crew.effect.started — merge — https://github.com/semjin-crom/daybreak-crew/pull/9
+- 2026-12-21T18:07:42.710Z crew.effect.done — merge — https://github.com/semjin-crom/daybreak-crew/pull/9
+- 2026-12-21T18:07:42.715Z crew.shift.finished — merged

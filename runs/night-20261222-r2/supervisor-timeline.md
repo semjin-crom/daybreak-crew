@@ -1,0 +1,33 @@
+- 2026-12-21T17:47:52.505Z running: Shift night-20261222-r2; deadline 2026-12-22T00:02:52.499Z
+- 2026-12-21T17:47:52.519Z phase: Entered Phase 1
+- 2026-12-21T17:47:52.524Z cycle-started: night-20261222-r2-c1
+- 2026-12-21T17:50:08.646Z cycle-finished: night-20261222-r2-c1: merged
+- 2026-12-21T17:50:11.119Z janitor-done: Reset tracked changes, switched to main, and fast-forward pulled origin/main
+- 2026-12-21T18:05:11.135Z cycle-started: night-20261222-r2-c2
+- 2026-12-21T18:07:42.810Z cycle-finished: night-20261222-r2-c2: merged
+- 2026-12-21T18:07:46.123Z janitor-done: Reset tracked changes, switched to main, and fast-forward pulled origin/main
+- 2026-12-21T18:22:46.157Z cycle-started: night-20261222-r2-c3
+- 2026-12-21T18:25:12.691Z cycle-finished: night-20261222-r2-c3: merged
+- 2026-12-21T18:25:16.248Z janitor-done: Reset tracked changes, switched to main, and fast-forward pulled origin/main
+- 2026-12-21T18:40:16.334Z cycle-started: night-20261222-r2-c4
+- 2026-12-21T18:40:53.283Z cycle-finished: night-20261222-r2-c4: nothing-to-do
+- 2026-12-21T18:40:53.400Z IDLE: No issue to fix; using verification for the rest of Phase 1
+- 2026-12-21T18:40:54.133Z janitor-skipped: Main checkout has no tracked changes
+- 2026-12-21T18:55:54.154Z verify-started: Batch 1 (seed 1001)
+- 2026-12-21T18:55:55.279Z verify-finished: Batch 1: ok
+- 2026-12-21T19:40:22.230Z lock-takeover: Replaced stale supervisor lock for PID 22337
+- 2026-12-21T19:40:22.251Z running: Shift night-20261222-r2; deadline 2026-12-22T00:02:52.499Z
+- 2026-12-21T19:40:22.253Z verify-started: Batch 2 (seed 1002)
+- 2026-12-21T19:40:22.788Z verify-finished: Batch 2: ok
+- 2026-12-21T19:41:22Z operator-note: Supervisor (PID 22337) died when the VM rebooted at 2026-12-22 04:08:25 JST (system boot time; second VM reboot tonight). Heartbeat stopped at 04:08:52 JST. Per the pre-agreed restart-only rule, the supervisor was restarted unchanged at 04:40:22 JST (new PID 5696, setsid+nohup, stale lock taken over); startedAt/deadlineAt are unchanged and no work content was altered. Evidence gap: heartbeat 04:08:52 -> 04:41:22 JST (about 32 minutes).
+- 2026-12-21T19:55:22.831Z verify-started: Batch 3 (seed 1003)
+- 2026-12-21T19:55:23.436Z verify-finished: Batch 3: ok
+- 2026-12-21T20:10:23.441Z verify-started: Batch 4 (seed 1004)
+- 2026-12-21T20:10:24.100Z verify-finished: Batch 4: ok
+- 2026-12-21T20:25:24.125Z verify-started: Batch 5 (seed 1005)
+- 2026-12-21T20:25:24.830Z verify-finished: Batch 5: ok
+- 2026-12-21T20:40:24.880Z verify-started: Batch 6 (seed 1006)
+- 2026-12-21T20:40:25.598Z verify-finished: Batch 6: ok
+- 2026-12-21T20:55:25.628Z verify-started: Batch 7 (seed 1007)
+- 2026-12-21T20:55:26.256Z verify-finished: Batch 7: ok
+- 2026-12-21T21:03:46.286Z terminated: SIGTERM

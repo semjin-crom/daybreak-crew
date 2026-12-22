@@ -1,0 +1,27 @@
+{
+  "batch": 18,
+  "seed": 1018,
+  "ok": true,
+  "checks": [
+    {
+      "name": "deterministic baseline report",
+      "ok": true,
+      "detail": "Two baseline reports were byte-identical"
+    },
+    {
+      "name": "baseline classifications",
+      "ok": true,
+      "detail": "All synthetic tests matched their expected classifications"
+    },
+    {
+      "name": "current classifications",
+      "ok": true,
+      "detail": "All synthetic tests matched their expected classifications"
+    },
+    {
+      "name": "comparison transitions",
+      "ok": true,
+      "detail": "All comparison sets matched the expected transitions"
+    }
+  ]
+}

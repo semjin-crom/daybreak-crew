@@ -1,0 +1,48 @@
+{
+  "shiftId": "night-20261222",
+  "startedAt": "2026-12-21T16:30:31.322Z",
+  "deadlineAt": "2026-12-21T22:45:31.322Z",
+  "status": "terminated",
+  "phase": 1,
+  "cycles": [
+    {
+      "n": 1,
+      "cycleId": "night-20261222-c1",
+      "status": "deferred",
+      "issueKey": "AaKZF5GZPLzjtY19LkM5",
+      "prUrl": null,
+      "reason": "Diff failed policy"
+    },
+    {
+      "n": 2,
+      "cycleId": "night-20261222-c2",
+      "status": "deferred",
+      "issueKey": "AaKZF5H3PLzjtY19LkM7",
+      "prUrl": null,
+      "reason": "Diff failed policy"
+    },
+    {
+      "n": 3,
+      "cycleId": "night-20261222-c3",
+      "status": "deferred",
+      "issueKey": "AaKZF5GZPLzjtY19LkM5",
+      "prUrl": null,
+      "reason": "Diff failed policy"
+    },
+    {
+      "n": 4,
+      "cycleId": "night-20261222-c4",
+      "status": "deferred",
+      "issueKey": "AaKZF5H7PLzjtY19LkM9",
+      "prUrl": null,
+      "reason": "Diff failed policy"
+    }
+  ],
+  "tirionLaunches": 12,
+  "fixJobs": 4,
+  "verifyBatches": [],
+  "idlePeriods": [],
+  "finalGate": null,
+  "reportGeneratedAt": null,
+  "endedAt": "2026-12-21T17:47:26.739Z"
+}
